@@ -1,0 +1,42 @@
+.user-details-container {
+  padding: 20px;
+}
+
+.user-details-section {
+  display: flex;
+  gap: 30px;
+}
+
+.user-photo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.user-photo, .user-signature {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.user-info-section {
+  flex: 1;
+}
+
+.user-info-section p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.section-title {
+  margin-bottom: 20px;
+  color: inherit;
+}
+
+/* Dark mode compatibility */
+[data-theme="dark"] .user-photo, 
+[data-theme="dark"] .user-signature {
+  border-color: #444;
+}
